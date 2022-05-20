@@ -1,4 +1,4 @@
-### Question and Answer
+### 1.1 Question and Answer
 
 |SL.NO|QUESTION|ANSWER|OBEJECTIVE/CONSTRAINT/FUNTION|
 |-----|--------|------|-----------------------------|			
@@ -21,7 +21,7 @@
 |17|What should be the weight of the bot?|300 gm |Constraint |
 |18|What are the dimensions of the bot? |10cm*10cm*10cm |Constraint |
 
-### Problem Definition
+### 1.2 Problem Definition
 
 Design a semi automatic rope stepping bot which is aesthetically pleasing,light weight and user friendly.This bot can carry a load of 2kg,it can work continously for 1 hour,it can move along a rope of length 1.5m,the speed of the bot is 3m/s.The bot can move from source to destination carrying the load along the rope,it can also detect if there are any obstacles in the path.The weight of the bot is about 300gm,the dimensions of the bot is 10cm*10cm*10cm.
 
