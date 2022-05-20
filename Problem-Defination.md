@@ -11,7 +11,7 @@
 |3|Should it be light weight? |Yes |Objective|
 |4|Should this bot be user friendly? |Yes |Objective |
 |5|Is it controlled by mechanical buttons or touch screen? |Mechanical |Objective |
-|6|How much load the rope can carry? |2kg|Objective|
+|6|How much load the bot can carry? |2kg|Objective|
 |7|Whether the system should have battery supply or power supply? |Battery supply |Objective 
 |8|How long the system works continuously? |1 hours |Objective |
 |9|What should be the length of the rope? |1.5m |Objective |
@@ -43,6 +43,11 @@ Design a semi automatic rope stepping bot which is aesthetically pleasing,light 
 ## 1.4 Identifying constraints
 |SI.no|Constraints|
 |-----|-----------|
-|1|
+|1|The bot should be light weight|
+|2|The bot should carry 2kg load|
+|3|The system should works continously for 1 hour|
+|4|The weight of the bot should be 300 gm|
+|5|The dimensions of the bot should 10cm*10cm*10cm|
+|6|The cost of the bot should be within Rs 2500|
 
 
