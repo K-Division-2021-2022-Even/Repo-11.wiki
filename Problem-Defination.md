@@ -1,3 +1,7 @@
+### Need statement
+*A rope stepping bot which moves along the rope from one point to another point carrying the load and dispenses the load after reaching the destination.*
+
+
 ### 1.1 Question and Answer
 
 |SL.NO|QUESTION|ANSWER|OBEJECTIVE/CONSTRAINT/FUNTION|
@@ -24,4 +28,21 @@
 ### 1.2 Problem Definition
 
 Design a semi automatic rope stepping bot which is aesthetically pleasing,light weight and user friendly.This bot can carry a load of 2kg,it can work continously for 1 hour,it can move along a rope of length 1.5m,the speed of the bot is 3m/s.The bot can move from source to destination carrying the load along the rope,it can also detect if there are any obstacles in the path.The weight of the bot is about 300gm,the dimensions of the bot is 10cm*10cm*10cm.
+
+### 1.3 Identifying client's objective
+|SI.no|Objectives|
+|-----|----------|
+|1|Machine should be semiautomatic|
+|2|Machine should be aesthatically pleasing|
+|3|Machine should be user friendly|
+|4|Machine should be light weight|
+
+### Problem defination version 1.1:-
+*Design a semiautomatic rope stepping bot,which is light weight,aesthatically pleasing and user friendly*
+
+## 1.4 Identifying constraints
+|SI.no|Constraints|
+|-----|-----------|
+|1|
+
 
