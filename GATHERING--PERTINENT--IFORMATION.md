@@ -70,4 +70,19 @@ dc motors were powered through Li-Po 12V dc battery.
 
 ![Circuit daigram](https://github.com/adityatidke/Rope-Climbing-Robot/blob/master/Images%20and%20Videos/Images/Circuit.png?raw=true)
 
+### Some Existing Models
+![ROPECLIMBING](https://user-images.githubusercontent.com/105234054/169647542-cf5b398d-ab36-4158-b211-f9e1accbe584.jpeg)
+![MODEL](https://cdn-learn.adafruit.com/assets/assets/000/054/651/medium800/robotics___cnc_uni_bot_0114_2kb.jpg?1527613353)
+![MDEL](https://i.etsystatic.com/20621101/r/il/2faa18/3119675716/il_fullxfull.3119675716_409a.jpg)
+![image](https://user-images.githubusercontent.com/105234054/169647778-808c2f31-ab4d-4399-a9a1-7486cc764ab4.png)
+
+### REFERENCE
+
+https://www.arrow.com/en/research-and-events/articles/ultrasonic-sensors-how-they-work-and-how-to-use-them-with-arduino
+
+https://www.thomasnet.com/articles/machinery-tools-supplies/pneumatic-actuators/
+
+https://www.instructables.com/circuits/arduino/projects/
+
+https://grabcad.com/
 
