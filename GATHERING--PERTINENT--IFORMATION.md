@@ -1,4 +1,4 @@
-# ROPE STEPPING BOT
+ # ROPE STEPPING BOT
 ## Need Statement
 ## Introduction
 The rapid growth of technology is enabling the researchers to
@@ -44,20 +44,30 @@ surveillance area.
 
 info:https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.673.3430&rep=rep1&type=pdf
 
+### Electronic aspect
 
-Electronic aspect
+1.Electronic Components used
 
-Electronic Components used
+2.Arduino Uno
 
-Arduino Uno
-dc motors
-Ultrasonic distance sensors
-Encoder
-L298n motor controller
-Battery
-Connecting wires and jumpers
-Total two dc motors were used. One to grab the rope with the help of an encoder and the second for climbing the rope.
-Two ultrasonic distance sensors were used to measure the distance of the bot from the floor and the top end of the rope.
+3.dc motors
+
+4.Ultrasonic distance sensors
+
+5.Encoder
+
+6.L298n motor controller
+
+7.Battery
+
+8.Connecting wires and jumpers
+
+9.Total two dc motors were used. One to grab the rope with the help of an encoder and the second for climbing the rope.
+
+10.Two ultrasonic distance sensors were used to measure the distance of the bot from the floor and the top end of the rope.
+
 dc motors were powered through Li-Po 12V dc battery.
+
+![Circuit daigram](https://github.com/adityatidke/Rope-Climbing-Robot/blob/master/Images%20and%20Videos/Images/Circuit.png?raw=true)
 
 
