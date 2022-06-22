@@ -1,7 +1,13 @@
-###vi
+### 6.1 3D MODEL
 
 
-### 6.1 CIRCUIT DIAGRAM
-![IMG_20220622_000803](https://user-images.githubusercontent.com/105036296/174874627-a73f186b-edd0-4825-8388-1a6e91af2866.jpg)
+### 6.2 CIRCUIT DIAGRAM
+![photo_2022-06-22_12-43-32](https://user-images.githubusercontent.com/105036296/174967788-2c50d729-caac-46c1-b80f-983f7b68d2f7.jpg)
+
 ![IMG_20220622_000826](https://user-images.githubusercontent.com/105036296/174874652-2d045f35-8a18-4541-978f-1fb6b8113c9b.jpg)
-![IMG_20220622_000738](https://user-images.githubusercontent.com/105036296/174874678-72c74dff-87d4-4454-a337-7221c530206c.jpg)
+
+![photo_2022-06-22_12-48-11](https://user-images.githubusercontent.com/105036296/174967903-a1a44c3c-d418-4a4e-a3fd-7c63441fdf6b.jpg)
+
+### 6.3 FLOW CHART
+### 6.4 BILL OF MATERIALS
+### 6.5 MOTOR AND BATTERY SIZING OF THE SYSTEM
